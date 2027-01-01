@@ -1,10 +1,10 @@
 # Index
 | Case | Log |
 |---|---|
-| lines_balance | logs/run.log:2 |
-| limit_field | logs/run.log:3 |
-| peer_field | logs/run.log:4 |
-| quality_in | logs/run.log:5 |
-| quality_out | logs/run.log:6 |
-| freeze_peer | logs/run.log:7 |
+| tx_blob | logs/run.log:2 |
+| fail_hard | logs/run.log:3 |
+| engine_result | logs/run.log:4 |
+| tx_json_model | logs/run.log:5 |
+| applied_flag | logs/run.log:6 |
+| broadcast_flag | logs/run.log:7 |
 ALL_CHECKS_PASSED logs/run.log:8 Rerun python3 check.py; sha256sum -c MANIFEST.sha256
